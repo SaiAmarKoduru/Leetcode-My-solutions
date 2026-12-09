@@ -333,6 +333,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3501-maximize-active-section-with-trade-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3707-equal-score-substrings](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3707-equal-score-substrings) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -598,6 +599,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [1352-product-of-the-last-k-numbers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3312-sorted-gcd-pair-queries](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3707-equal-score-substrings](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3707-equal-score-substrings) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3903-smallest-stable-index-i) |
 ## Greedy
