@@ -202,6 +202,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3903-smallest-stable-index-i) |
+| [3925-concatenate-array-with-reverse](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Hash Table
 |  |
@@ -368,6 +369,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3360-stone-removal-game](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3925-concatenate-array-with-reverse](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Stack
 |  |
 | ------- |
