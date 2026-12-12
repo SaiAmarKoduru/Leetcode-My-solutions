@@ -169,6 +169,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [2333-minimum-sum-of-squared-difference](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2786-visit-array-positions-to-maximize-score) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -557,6 +558,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [1406-stone-game-iii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1406-stone-game-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2786-visit-array-positions-to-maximize-score) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3393-count-paths-with-the-given-xor-value](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3393-count-paths-with-the-given-xor-value) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
