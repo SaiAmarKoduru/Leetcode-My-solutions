@@ -199,6 +199,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3804-number-of-centered-subarrays](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3804-number-of-centered-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -249,6 +250,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3731-find-missing-elements) |
+| [3804-number-of-centered-subarrays](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3804-number-of-centered-subarrays) |
 ## Sorting
 |  |
 | ------- |
@@ -640,6 +642,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3345-smallest-divisible-digit-product-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3499-maximize-active-section-with-trade-i) |
+| [3804-number-of-centered-subarrays](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3804-number-of-centered-subarrays) |
 | [3886-sum-of-sortable-integers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Memoization
 |  |
