@@ -152,6 +152,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0628-maximum-product-of-three-numbers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0733-flood-fill](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0733-flood-fill) |
 | [0877-stone-game](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0877-stone-game) |
+| [0953-verifying-an-alien-dictionary](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [0989-add-to-array-form-of-integer](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0989-add-to-array-form-of-integer) |
 | [1046-last-stone-weight](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1046-last-stone-weight) |
 | [1254-number-of-closed-islands](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1254-number-of-closed-islands) |
@@ -233,6 +234,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0442-find-all-duplicates-in-an-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0496-next-greater-element-i) |
+| [0953-verifying-an-alien-dictionary](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1096-brace-expansion-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1096-brace-expansion-ii) |
 | [1726-tuple-with-same-product](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1726-tuple-with-same-product) |
 | [2747-count-zero-request-servers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2747-count-zero-request-servers) |
@@ -319,6 +321,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0678-valid-parenthesis-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0953-verifying-an-alien-dictionary](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1021-remove-outermost-parentheses](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1096-brace-expansion-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1096-brace-expansion-ii) |
