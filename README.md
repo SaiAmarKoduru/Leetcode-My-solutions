@@ -200,6 +200,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3804-number-of-centered-subarrays](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3804-number-of-centered-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -289,6 +290,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3731-find-missing-elements) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## String
@@ -444,6 +446,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3620-network-recovery-pathways) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -780,6 +783,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0169-majority-element](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0190-reverse-bits) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Search Tree
 |  |
@@ -884,4 +888,8 @@ These solutions are written for learning, interview preparation, and continuous 
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Quickselect
+|  |
+| ------- |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 <!---LeetCode Topics End-->
