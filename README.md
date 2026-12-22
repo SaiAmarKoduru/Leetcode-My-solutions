@@ -252,6 +252,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3483-unique-3-digit-even-numbers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3731-find-missing-elements) |
@@ -290,6 +291,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3731-find-missing-elements) |
@@ -350,6 +352,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3501-maximize-active-section-with-trade-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3707-equal-score-substrings](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3707-equal-score-substrings) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -647,6 +650,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3281-maximize-score-of-numbers-in-ranges) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Enumeration
@@ -689,6 +693,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
 |  |
 | ------- |
