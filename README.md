@@ -240,6 +240,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0953-verifying-an-alien-dictionary](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1096-brace-expansion-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1096-brace-expansion-ii) |
 | [1726-tuple-with-same-product](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1726-tuple-with-same-product) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2747-count-zero-request-servers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -342,6 +343,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2409-count-days-spent-together](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2409-count-days-spent-together) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -690,6 +692,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0169-majority-element](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0383-ransom-note) |
 | [1726-tuple-with-same-product](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1726-tuple-with-same-product) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
