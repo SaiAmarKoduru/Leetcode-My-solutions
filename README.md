@@ -151,6 +151,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0561-array-partition](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0733-flood-fill](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0733-flood-fill) |
+| [0848-shifting-letters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0848-shifting-letters) |
 | [0877-stone-game](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0877-stone-game) |
 | [0953-verifying-an-alien-dictionary](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [0989-add-to-array-form-of-integer](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0989-add-to-array-form-of-integer) |
@@ -327,6 +328,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0392-is-subsequence](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0392-is-subsequence) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0678-valid-parenthesis-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0678-valid-parenthesis-string) |
+| [0848-shifting-letters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0953-verifying-an-alien-dictionary](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0953-verifying-an-alien-dictionary) |
@@ -626,6 +628,7 @@ These solutions are written for learning, interview preparation, and continuous 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0303-range-sum-query-immutable) |
+| [0848-shifting-letters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0848-shifting-letters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3312-sorted-gcd-pair-queries](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3364-minimum-positive-sum-subarray) |
