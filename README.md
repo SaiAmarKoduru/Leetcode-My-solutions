@@ -207,6 +207,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3804-number-of-centered-subarrays](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3804-number-of-centered-subarrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -260,6 +261,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3718-smallest-missing-multiple-of-k](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3731-find-missing-elements) |
 | [3804-number-of-centered-subarrays](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3804-number-of-centered-subarrays) |
+| [3842-toggle-light-bulbs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -299,6 +301,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3731-find-missing-elements) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3842-toggle-light-bulbs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## String
@@ -393,6 +396,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3925-concatenate-array-with-reverse](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Stack
