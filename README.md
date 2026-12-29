@@ -924,4 +924,8 @@ These solutions are written for learning, interview preparation, and continuous 
 |  |
 | ------- |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
