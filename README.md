@@ -170,6 +170,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [1726-tuple-with-same-product](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1726-tuple-with-same-product) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -244,6 +245,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0953-verifying-an-alien-dictionary](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1096-brace-expansion-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1096-brace-expansion-ii) |
 | [1726-tuple-with-same-product](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1726-tuple-with-same-product) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2747-count-zero-request-servers](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -348,6 +350,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1927-sum-game](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -705,6 +708,7 @@ These solutions are written for learning, interview preparation, and continuous 
 | [0169-majority-element](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/0383-ransom-note) |
 | [1726-tuple-with-same-product](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/1726-tuple-with-same-product) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/SaiAmarKoduru/Leetcode-My-solutions/tree/master/3312-sorted-gcd-pair-queries) |
